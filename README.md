@@ -22,7 +22,6 @@
 - 💻 Skilled in **Java, DSA & Web Development**
 - 🤖 Exploring **AI, Cyber Security & Cloud**
 - 🚀 Focused on building **real-world scalable projects**
-- 🎯 Goal: Crack top tech roles & become elite developer
 
 ---
 
