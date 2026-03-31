@@ -1,75 +1,127 @@
+<!-- ================= PREMIUM BANNER ================= -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Raj786-dev/Raj786-dev/main/banner.png" />
+</p>
+
 <h1 align="center">Hi 👋, I'm Raj Verma</h1>
-<h3 align="center">🚀 Passionate Developer | 💻 B.Tech IT Student | 🔥 Problem Solver</h3>
+<h3 align="center">🚀 Full Stack Developer | 💻 B.Tech IT | 🔥 Building Scalable & Real-World Projects</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Java+Developer;Web+Developer;DSA+Learner;Future+Full+Stack+Engineer&center=true&width=500&height=50">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Java+Developer;Full+Stack+Developer;DSA+Enthusiast;AI+Explorer;Open+to+Opportunities&center=true&width=600&height=50">
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Raj786-dev&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
 </p>
 
 ---
 
-## 👨‍💻 About Me:
+## 🧑‍💻 About Me:
+
 - 🎓 B.Tech IT Student (AKTU)
-- 🌱 Currently learning **Java, DSA & Web Development**
-- 🤖 Interested in **AI, Cyber Security & Full Stack Development**
-- ⚡ Love building real-world projects & solving problems
+- 💻 Skilled in **Java, DSA & Web Development**
+- 🤖 Exploring **AI, Cyber Security & Cloud**
+- 🚀 Focused on building **real-world scalable projects**
+- 🎯 Goal: Crack top tech roles & become elite developer
 
 ---
 
-## 🌐 Connect with me:
-<p align="left">
-<a href="https://linkedin.com/in/your-link" target="blank">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" />
+## 🌐 Connect With Me:
+
+<p align="center">
+<a href="https://www.linkedin.com/in/raj-verma-3310a4324" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
 </a>
-<a href="mailto:your-email@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail" />
+<a href="mailto:rv734843@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Mail-red?style=for-the-badge&logo=gmail"/>
 </a>
-<a href="https://github.com/your-username">
-<img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github" />
+<a href="https://github.com/Raj786-dev" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
 </a>
 </p>
 
 ---
 
 ## 🛠️ Tech Stack:
-<p>
-<img src="https://img.shields.io/badge/HTML-orange?style=for-the-badge&logo=html5"/>
-<img src="https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css3"/>
-<img src="https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript"/>
-<img src="https://img.shields.io/badge/Java-red?style=for-the-badge&logo=java"/>
-<img src="https://img.shields.io/badge/C-grey?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql"/>
-</p>
 
----
-
-## 📊 GitHub Stats:
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight" />
-<br/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=tokyonight" />
-<br/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=tokyonight" />
+<img src="https://skillicons.dev/icons?i=html,css,js,java,c,mysql,git,github,vscode" />
 </p>
 
 ---
 
-## 🚀 Projects:
-- 🔍 **Sentinel Vision** – AI Powered Object Tracking System  
-- 🍽️ **Restaurant Website** – Premium UI food ordering website  
-- 🏨 **Hotel Website** – Responsive booking website  
+## 🚀 Featured Projects:
 
----
+### 🔍 Sentinel Vision (AI Object Tracking)
+AI-based system that detects object presence/absence using real-time webcam feed.
 
-## 💡 Fun Fact:
-😎 "Code. Debug. Repeat. Success will follow!"
-
----
-
-## 👀 Visitor Count:
-<p align="left">
-<img src="https://komarev.com/ghpvc/?username=your-username&label=Profile%20views&color=0e75b6&style=flat" />
+**Tech Stack:** AI/ML | Computer Vision | Python  
+<p>
+<a href="https://github.com/Raj786-dev" target="_blank">
+<img src="https://img.shields.io/badge/Code-black?style=for-the-badge&logo=github"/>
+</a>
 </p>
 
 ---
 
-<h3 align="center">🔥 Thanks for visiting my profile 🔥</h3># Raj-Verma-
+### 🍽️ Restaurant Website
+Premium UI-based restaurant platform with menu system, booking feature & modern UX.
+
+**Tech Stack:** HTML | CSS | JavaScript  
+<p>
+<a href="https://github.com/Raj786-dev" target="_blank">
+<img src="https://img.shields.io/badge/Code-black?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+---
+
+### 🏨 Hotel Booking Website
+Responsive hotel website with room showcase, booking UI & clean design.
+
+**Tech Stack:** HTML | CSS | JavaScript  
+<p>
+<a href="https://github.com/Raj786-dev" target="_blank">
+<img src="https://img.shields.io/badge/Code-black?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+---
+
+## 📊 GitHub Analytics:
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Raj786-dev&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Raj786-dev&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raj786-dev&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🏆 Achievements & Activity:
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Raj786-dev&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Raj786-dev&theme=tokyonight" />
+</p>
+
+---
+
+## 💡 Developer Mindset:
+
+<p align="center">
+🔥 "Consistency + Discipline + Coding = Success" 🔥
+</p>
+
+---
+
+<h3 align="center">✨ Thanks for visiting my profile ✨</h3>
